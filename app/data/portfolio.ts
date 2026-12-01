@@ -209,14 +209,14 @@ export const projects: Project[] = [
   },
   {
     id: '3',
-    title: 'Go Kerinci - Portal Wisata',
+    title: 'Razor Districts - Barbershop Booking Site',
     description:
-      'Tourism portal for Kerinci featuring destination information, ticket prices, and visitor reviews (Currently in development)',
+      'Editorial-style landing page and seat booking flow for a modern barbershop in Ngawi',
     longDescription:
-      'A comprehensive tourism portal dedicated to showcasing the beauty of Kerinci. The platform provides detailed information about various tourist destinations, up-to-date ticket pricing, and authentic visitor reviews. This project is currently in active development and will continue to evolve with new features and content.',
-    image: '/gokerinci.png',
-    techStack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Laravel', 'MySQL', 'Vercel'],
-    liveUrl: 'https://gokerinci.vercel.app',
+      'A design showcase site for a modern barbershop, built around a bold neo-brutalist layout with sticker-style cards, chunky type, and a warm grid background. The page walks visitors through advantages, services and pricing, a gallery, location details, and a seat-booking form that reserves a chair for 15 minutes. Built with React and Vite for fast loads, styled with Tailwind CSS and shadcn/ui components.',
+    image: '/razor.png',
+    techStack: ['React', 'Vite', 'TypeScript', 'Tailwind CSS', 'shadcn/ui', 'Vercel'],
+    liveUrl: 'https://razor-district.vercel.app',
     featured: true,
   },
 ];
