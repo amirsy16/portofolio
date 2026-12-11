@@ -11,7 +11,7 @@
 
 A modern, minimal portfolio site built to showcase my work, skills, and experiences as a Fullstack Web Developer.
 
-[🌐 Live Demo](https://syraxel.vercel.app) · [📧 Contact](mailto:Amirsyofian2@gmail.com) · [💼 LinkedIn](https://linkedin.com/in/amirsyofian)
+[🌐 Live Demo](https://amirsyofian.my.id) · [📧 Contact](mailto:Amirsyofian2@gmail.com) · [💼 LinkedIn](https://linkedin.com/in/amirsyofian)
 
 </div>
 

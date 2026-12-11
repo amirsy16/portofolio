@@ -196,18 +196,6 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    id: '2',
-    title: 'Syraxel - Jasa Pembuatan Website',
-    description:
-      'Web development service platform focused on helping SMEs and companies grow digitally with affordable website solutions',
-    longDescription:
-      'A professional web development service platform offering affordable website creation for SMEs (UMKM) and companies. Designed to help businesses establish their digital presence, reach more customers, and grow efficiently through modern, high-quality web solutions.',
-    image: '/webdev.png',
-    techStack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Vercel'],
-    liveUrl: 'https://syraxel.vercel.app',
-    featured: true,
-  },
-  {
     id: '3',
     title: 'Razor Districts - Barbershop Booking Site',
     description:
