@@ -182,16 +182,6 @@ body {
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E");
 }
 
-/* Ledger marquee */
-@keyframes ledger-marquee {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
-}
-
-.animate-ledger-marquee {
-  animation: ledger-marquee 28s linear infinite;
-}
-
 /* Karet efek ketikan (TypewriterName) */
 @keyframes type-caret-blink {
   0%, 55% { opacity: 1; }
@@ -204,12 +194,6 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
   .type-caret {
-    animation: none;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .animate-ledger-marquee {
     animation: none;
   }
 }

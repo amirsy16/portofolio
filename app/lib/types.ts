@@ -39,16 +39,14 @@ export interface Social {
   icon: 'Github' | 'Linkedin' | 'Mail' | 'Instagram';
 }
 
-export interface SkillCategory {
-  category: string;
-  skills: string[];
+export interface StackProductionEntry {
+  name: string;
+  note: string;
 }
 
-export interface Skill {
-  name: string;
-  icon: string;
-  color: string;
-  subSkills?: string[];
+export interface StackWorkingGroup {
+  category: string;
+  items: string[];
 }
 
 export interface Project {

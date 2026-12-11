@@ -1,4 +1,4 @@
-import { PersonalInfo, SkillCategory, Skill, Project, Education } from '@/app/lib/types';
+import { PersonalInfo, StackProductionEntry, StackWorkingGroup, Project, Education } from '@/app/lib/types';
 
 export const personalInfo: PersonalInfo = {
   name: 'Amir Syofian',
@@ -57,118 +57,61 @@ export const personalInfo: PersonalInfo = {
   ],
 };
 
-export const skills: SkillCategory[] = [
-  {
-    category: 'Frontend',
-    skills: [
-      'React',
-      'Next.js',
-      'TypeScript',
-      'Tailwind CSS',
-      'JavaScript',
-      'HTML/CSS',
-      'Redux',
-      'React Query',
-    ],
-  },
-  {
-    category: 'Backend',
-    skills: [
-      'Node.js',
-      'Express',
-      'PostgreSQL',
-      'MongoDB',
-      'Prisma',
-      'REST API',
-      'GraphQL',
-      'Auth (JWT)',
-    ],
-  },
-  {
-    category: 'Tools & Others',
-    skills: [
-      'Git & GitHub',
-      'Docker',
-      'VS Code',
-      'Figma',
-      'Vercel',
-      'AWS',
-      'Linux',
-      'Agile/Scrum',
-    ],
-  },
-];
-
-export const techStack: Skill[] = [
-  {
-    name: 'PHP',
-    icon: 'SiPhp',
-    color: '#777BB4',
-  },
+// Stack section data. `stackProduction` lists only tools with shipped work
+// behind them; every note points at a real build from `projects` or
+// `experience`. `stackWorking` is the owner's own list for tools that have
+// no shipped build yet, so nothing in the section is a bare claim.
+export const stackProduction: StackProductionEntry[] = [
   {
     name: 'Laravel',
-    icon: 'SiLaravel',
-    color: '#FF2D20',
+    note: 'Zakat and donation finance system for LAZ Insan Madani Jambi, solo-built and maintained since March 2025',
   },
   {
     name: 'Filament',
-    icon: 'SiLaravel',
-    color: '#FDAE4B',
+    note: 'Admin panel of the same system, built for lembaga staff to operate',
   },
   {
     name: 'MySQL',
-    icon: 'SiMysql',
-    color: '#4479A1',
+    note: 'Datastore behind that system\'s transactions and financial reports',
   },
   {
-    name: 'JavaScript',
-    icon: 'SiJavascript',
-    color: '#F7DF1E',
+    name: 'PHP',
+    note: 'Backend language under the Laravel build',
   },
   {
-    name: 'Node.js',
-    icon: 'SiNodedotjs',
-    color: '#339933',
+    name: 'Livewire',
+    note: 'Interactive forms and tables inside the zakat system',
   },
   {
     name: 'React',
-    icon: 'SiReact',
-    color: '#61DAFB',
+    note: 'Razor Districts barbershop booking site',
   },
   {
     name: 'Next.js',
-    icon: 'SiNextdotjs',
-    color: '#000000',
+    note: 'This portfolio, statically prerendered and deployed on Vercel',
   },
   {
     name: 'TypeScript',
-    icon: 'SiTypescript',
-    color: '#3178C6',
+    note: 'Razor Districts and this portfolio',
   },
   {
     name: 'Tailwind CSS',
-    icon: 'SiTailwindcss',
-    color: '#06B6D4',
+    note: 'Styling layer of every shipped build above',
+  },
+];
+
+export const stackWorking: StackWorkingGroup[] = [
+  {
+    category: 'Frontend',
+    items: ['JavaScript', 'HTML/CSS', 'Redux', 'React Query'],
   },
   {
-    name: 'Bootstrap',
-    icon: 'SiBootstrap',
-    color: '#7952B3',
+    category: 'Backend',
+    items: ['Node.js', 'Express', 'PostgreSQL', 'MongoDB', 'Prisma', 'REST API', 'GraphQL', 'Auth (JWT)'],
   },
   {
-    name: 'Git',
-    icon: 'SiGit',
-    color: '#F05032',
-  },
-  {
-    name: 'GitHub',
-    icon: 'SiGithub',
-    color: '#181717',
-  },
-  {
-    name: 'Supabase',
-    icon: 'SiSupabase',
-    color: '#3ECF8E',
+    category: 'Tools & Others',
+    items: ['Git & GitHub', 'Docker', 'VS Code', 'Figma', 'Vercel', 'AWS', 'Linux', 'Agile/Scrum'],
   },
 ];
 

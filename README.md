@@ -93,8 +93,8 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 All personal data is centralized in [`app/data/portfolio.ts`](app/data/portfolio.ts):
 
 - **`personalInfo`** — Name, role, bio, location, education, social links, work experience
-- **`skills`** — Skill categories (Frontend, Backend, Tools)
-- **`techStack`** — Icon-based tech stack display
+- **`stackProduction`** — Tools with shipped proof of work (the stack ledger)
+- **`stackWorking`** — Working-knowledge tool groups, stated as is
 - **`projects`** — Project list with image/video, tech stack, links, and featured flag
 
 Swap out `public/profil.jpg`, `public/mylogo.png`, and `public/mylogodark.png` with your own assets.
